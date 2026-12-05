@@ -161,11 +161,7 @@ function About() {
               learning new technologies.
             </motion.p>
 
-            <motion.p variants={item}>
-              My dream is to become a Software Engineer
-              at a top product-based company where I can
-              build impactful applications.
-            </motion.p>
+            
 
           </motion.div>
 
