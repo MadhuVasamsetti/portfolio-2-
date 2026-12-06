@@ -158,7 +158,7 @@ function About() {
               I enjoy designing modern user interfaces,
               building scalable backend systems,
               solving DSA problems and continuously
-              learning new technologies
+              learning new technologies.
             </motion.p>
 
             <motion.p variants={item}>
