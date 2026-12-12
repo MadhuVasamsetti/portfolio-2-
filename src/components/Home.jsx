@@ -53,7 +53,7 @@ function Counter({ value, suffix }) {
 
     const tick = (now) => {
       const progress = Math.min((now - start) / duration, 1);
-      const eased = 1 - Math.pow(1 - progress, 3); // ease-out cubic
+      const eased = 1 - Math.pow(1 - progress, 3); 
       setDisplay(Math.round(eased * value));
       if (progress < 1) requestAnimationFrame(tick);
     };
