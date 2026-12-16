@@ -198,7 +198,7 @@ function Home() {
             Passionate Full Stack Developer specializing in React,
             Node.js, Express.js and MongoDB.
             I love creating modern, scalable and visually beautiful
-            web applications that solve real-world problems.
+            web applications that solve real-world problems
           </motion.p>
 
           <motion.div className="hero-buttons" variants={itemVariants}>
